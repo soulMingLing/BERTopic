@@ -1,23 +1,44 @@
-Telstra has refused to rule out doing business with telecommunications supplier ZTE, which is shortlisted to build Australia's high-speed mobile network, after claims the Chinese-based company is corrupt.
-Australia's biggest telco has defended its high standards when choosing suppliers after revelations that ZTE has been involved in systemic foreign bribery and corrupt payments to government officials, but Telstra has not taken the Chinese telco off a shortlist of five companies that could build Australia's 5G network.
-ZTE is one of the world's largest suppliers of telecommunications equipment. Companies on the shortlist already make up of the majority of those globally that have the ability to build the network.
-During a phone conference on Monday, Telstra chief financial officer Warwick Bray said the company had noted reports about ZTE and that Telstra had "the strongest supplier governance and policies and we always review new material."
-"Governance and probity and abiding by regulations is a critical part of our supplier decisions," he said.
-But he declined to answer further questions about the ZTE situation, including whether there was much choice for the telco to pick from outside of China, saying the call was a "trading update".
-Later a Telstra spokesman refused to clarify whether the revelations about ZTE would see it scrubbed from the shortlist but did say the telco "will monitor this situation closely".
-"We expect that our suppliers comply with our standards which are described in our supplier code of conduct," he said.
-"We seek to ensure that gifts, prizes and hospitality are not given or accepted in inappropriate circumstances, including where the offering or acceptance may compromise (or be perceived to compromise) independence, or be construed as a bribe."
-He would not confirm when a decision needed to be made on the contract.
-Chinese technology company Huawei, also on Telstra's shortlist, is banned in the US on security grounds and faces criminal charges for breaching sanctions.
-Huawei Australia's director of corporate affairs Jeremy Mitchell said it was a "100 per cent employee-owned company and poses no security threat in any country".
-"Our products and solutions are trusted in more than 170 countries and regions. In 30 years, not a single telco operator has experienced a security issue with our equipment, including Australian operators," Mr Mitchell said.
-The next generation ultra-fast mobile 5G technology underpins the telco's strategy to become a technology company, providing both dumb pipes and connectivity, as well as the data and solutions for businesses.
-Industry insiders said ZTE and Huawei had won work around the world because they had been highly competitive on price and were technology leaders.
-“[Chinese government-backed backed entities] don’t need to bribe anyone to pick-up … the railway wireless network in Perth. They can just go in at a lower cost than everyone else, like Ericsson or Nokia, and win the business that way," said one industry insider, speaking on the condition of anonymity.
-Mr Bray said Telstra had dropped ZTE-branded devices on Friday, following an announcement in April of a denial order stopping US companies from selling components and software to the Chinese supplier, which then prevented devices being manufactured for Telstra's range.
-"We are hopeful that ZTE will be able to reach a resolution to this matter soon so that we can recommence selling Telstra-branded ZTE devices," Telstra head of innovation and strategy Michele Garra said in a blog post last week.
-Contacted for comment Home Affairs Minister Peter Dutton's office pointed to the government's recently passed legislation covering security around telecommunications and critical infrastructure.
-"The government will determine whether changes to the telecommunications network or other critical infrastructure pose a risk to national security and provide this advice to industry on a case-by-case basis," Mr Dutton's spokeswoman said.
-"The government respects the rights of all sovereign nations to make decisions in their national interest."
-US President Donald Trump said on Monday he would help China's President Xi Jinping to get ZTE back into business, saying too many jobs in China had been lost.
-"President Xi of China, and I, are working together to give massive Chinese phone company, ZTE, a way to get back into business, fast," Trump tweeted. "Too many jobs in China lost. Commerce Department has been instructed to get it done!"
+A day before Peng Zhang's father was scheduled for a complex spinal surgery in Beijing, he slipped the surgeon a red envelope filled with $4,000 cash.
+Mr Zhang, 34, was taken aback when the surgeon refused his gesture — on top of the hefty $15,000 hospital bill — that was intended to ensure his father was provided the best care available during the procedure.
+"I tried to give her the red envelope again before she discharged my father from the hospital, but she turned me down again," Mr Zhang said.
+In China, it is common for patients to discreetly gift medical practitioners red envelopes of cash — known as hongbao in Chinese — in the hopes of being prioritised in a medical system struggling to cope with the country's 1.4 billion people.
+Patients often feel inclined to hand out hongbaos for a range of much-needed healthcare services from dental treatments to births to major heart operations.
+Hongbaos are in fact a well-known part of China's gift-giving tradition during cultural events like Lunar New Year, weddings, and birthdays.
+But while the red envelopes may very much be part of Chinese culture, President Xi Jinping has been trying to outlaw the practice for the purpose of bribery as part of his ongoing, signature anti-corruption crackdown since 2012 .
+Mr Xi's pledge to crack down on "tigers and flies" — a slang phrase to refer to powerful officials embezzling millions of dollars to local civil servants indulging in expensive banquets — has reportedly snared more than 1.5 million government officials over the past five years.
+But despite an official decree from China's National Health and Family Planning Commission in February 2014 banning the exchange of money in red envelopes in larger hospitals where the practice is rife, the gift-giving tradition has proved very hard to regulate.
+Aside from red envelopes, people in China are also known to give expensive cigarettes, gift cards, groceries, and even luxury handbags to a range of civil servants including kindergarten teachers, police officers, and government officials.
+Dan Hough, Professor of Politics at the University of Sussex, told the ABC that anyone who has spent time in China can recognise that corruption is a challenge from "the lowest levels to the highest levels" of society.
+"There's almost certainly a very clear idea that we do want to stop some of the most obvious types of corruption," he said.
+"[But it's also] about making sure that the socio-economic system continues to produce the goods [and] economic growth in a way that the CCP [Communist Party of China] can control and can steer."
+When asked whether the red envelopes could be considered a form of bribery, Dr Hough said the problem arises when cultural norms clash with questionable practices in the West.
+"The red envelope is part of a culture of gift-giving that's existed for hundreds of years," he said.
+"The question comes, of course, as to where the line is drawn between being a nice chap giving somebody a present [versus] actually expecting something in return, which can be seen as inappropriate."
+But unless it was a token gift and of limited value, such as a bottle of wine, Leslie Holmes, professor emeritus of political science at the University of Melbourne, said corruption specialists would see it as "improper" — particularly if it was in the form of cash.
+"If they are giving it in advance, and it's very clearly meant to prioritise them, give them extra access and so on, then I'd call it bribery," Dr Holmes told the ABC.
+"Certainly Xi Jinping seems to consider it bribery — it's one small part of his anti-corruption campaign."
+Many patients across China bypass their community medical centre and travel for hours to top hospitals in first-tier cities like Beijing, Shanghai, and Guangzhou to access better health care.
+On top of already expensive hospitals fees, many try to slip hundreds and even thousands of dollars to doctors and surgeons so they can feel reassured that the medical professionals will do a good job, as opposed to cutting corners.
+Other patients, perhaps on a waiting list with 100 other people who have an appointment with the same doctor that day, may hope to receive a more comprehensive treatment or diagnosis.
+"They have no faith in the system, social capital levels are really low, and they have very little faith in people doing what they say they're going to do."
+China's Social Credit System — a proposed national system designed to value and engineer better individual behaviour by establishing the scores of 1.4 billion citizens — is aimed to tackle that perceived lack of trust within society.
+Shenshen Cai, a lecturer in Chinese studies at Swinburne University of Technology, said doctors typically expected gift money from the patients, especially in larger hospitals and for doctors that come highly recommended.
+"Doctors are very pragmatic I think nowadays," she said.
+"In TV dramas, there are model doctors who never take money from patients and they care about everybody's conditions, but things are actually not like that. It's just government propaganda.
+While doctors should have a high moral standard, Dr Cai believes China's economic reform and opening up policies of 1978 have been a major driver of capitalist values.
+"I think things started to change after the opening up policy," she said.
+"Everyone just wants to make money."
+While China is a communist country in theory, Dr Hough said it was one of the most capitalist countries in the world.
+"In essence, money matters and money talks, and for that reason, you do find that money is at the core of everything that happens, in terms of social status [and] prestige," he said.
+"Therefore, if you can pay for something, you will, because it's seen as being the best way to get it.
+But in China, where the public health system only covers a limited amount of medical costs and treatments, not everyone can afford such extravagant gratuities.
+Former politics lecturer from Tsinghua University, Qiang Wu, said red envelopes, bribery, as well as guanxi — a Chinese concept of networking and relationships that could be perceived in the West as nepotism — gained popularity during the economic hardships of the 1970s.
+After the start of China's economic reforms in 1978 as more people wanted to improve their standard of living, people began to use guanxi even more to pursue better opportunities, he said.
+People in China now use guanxi to jump hour-long queues and get better property deals — even enrolling children in a highly sought after school sees parents turning to guanxi.
+Dr Cai adds that China's gift-exchanging culture can even be seen in kindergartens, with parents typically giving teachers gift cards rather than cash to prioritise their children.
+"The parents hope the teachers will better look after their children," she explained.
+"Parents communicate with each other and decide to give money because other people are giving [teachers] money too.
+While acknowledging that it would take time for the gifting culture to change, Dr Holmes believes the first step might be to raise awareness.
+"An educational campaign would be the most obvious way of doing it, to make it clear that China is moving forward, it's now in the 21st Century, and some of the traditions [and] cultural patterns need to change," he said.
+"But we all know that culture takes a long time to change."
+The ABC has approached China's National Health and Family Planning Commission for comment.

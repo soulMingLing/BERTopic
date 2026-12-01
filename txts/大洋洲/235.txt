@@ -1,44 +1,19 @@
-A Chinese company shortlisted to build Telstra's next superfast mobile network and critical West Australian technology infrastructure has bribed foreign officials and faced US criminal penalties for sanctions busting.
-China's ZTE has become the world’s third largest supplier of telecommunications equipment but documents obtained by Fairfax Media reveal the company engaged in systemic foreign bribery, hosting an internal department devoted to making corrupt payments to government officials.
-Documents show ZTE paid out more than 20 per cent of one contract's value in bribes to government officials in west Africa – payments that were meticulously recorded in internal accounts. According to the documents, ZTE paid bribes of $US12.8 million ($17 million) to secure one contract.
-The bribery revelations come just weeks after Washington banned US firms from supplying components to ZTE, after criminal charges were brought against the company for breaching sanctions with Iran and North Korea.
-The United States has put pressure on Australia to block Chinese companies from bidding for sensitive mobile services amid growing concern about foreign influence.
-Despite this, Fairfax Media has confirmed that ZTE is one of two companies shortlisted for a $120 million contract to roll out a new communications system for Perth’s metropolitan rail system. The new system will control signalling and operations and is designed to ultimately run the city’s driverless train network.
-ZTE is also one of five shortlisted bidders for Telstra’s 5G mobile phone network along with another Chinese technology giant, Huawei, which is also banned on national security grounds in the US and is facing similar criminal charges to ZTE for breaching sanctions.
-In a surprise move, US President Donald Trump tweeted his intention to help ZTE in an apparent bid to reassure Beijing amid negotiations over the ongoing US-China trade dispute.
-Nevertheless, security concerns around ZTE and Huawei are well-established in Western capitals.
-The issue of Huawei or ZTE building Australia’s 5G networks was raised by national security agencies in Washington during Prime Minister Malcolm Turnbull’s visit in February.
-Even though ZTE is banned on national security grounds in the US and Britain, the West Australian government and Telstra continue to deal with the Shenzhen-based firm. The other short-listed bidder for the Perth rail contract is Huawei.
-Huawei was banned by the Australian government on national security grounds in 2012 from bidding on contracts for the national broadband network.
-Any awarding of the WA contract to either ZTE or Huawei – both companies with strong links to the Chinese government – would appear to be at odds with efforts by the Turnbull government to roll back Beijing’s potential influence over critical infrastructure assets in Australia.
-A spokesman for the Public Transport Authority of WA would not comment on the shortlisted bidders, but said that advice had been sought from federal and state government agencies, and a private security contractor specialising in high-level cyber security had been engaged.
-"Based on this advice we have built more than 80 functional requirements for cyber security into the project contract, and will employ robust strategies to ensure the security of PTA systems," the spokesman said.
-Telstra has confirmed ZTE was one of five short-listed bidders for Telstra's 5G mobile phone network, along with Huawei.
-On Thursday Telstra said it was ceasing sales of ZTE phones and mobile broadband devices, due to the US ban. ZTE is appealing the US ban, which is seen as particularly detrimental to its handset business.
-The Wall Street Journal has reported that ZTE claims its failure to comply with a US settlement agreement after its sanction breach was due to poor internal controls, not systemic deception.
-The federal government's Home Affairs Department declined to comment.
-The internal documents seen by Fairfax Media show ZTE was systematic in its approval and documentation of bribery, as it sought to expand outside its home market of China in the early 2000s.
-The files from a company insider show the state-backed ZTE paid out $US12.8 million in bribes to secure contracts for two mobile phone networks in the west African country of Benin.
-The payments to officials in Benin happened in 2005 and 2006 but, according to the documents, they were part of an elaborate bribery system set up inside the company, which has never been investigated or disclosed.
-According to an internal reconciliation of the payments, 29 officials from late Benin president Mathieu Kerekou down received the money, mostly in cash.
-The source said these bribes had to be approved by multiple managers within ZTE, including senior executives at its Shenzhen headquarters and senior staff in the firm's African division.
-In a statement to Fairfax Media, ZTE refused to comment on the specific allegations but said it would look into the matter.
-“We will investigate on [sic] this as per the company’s compliance policy and procedure,” a spokesman for ZTE said in an email.
-An Excel spreadsheet documenting the graft shows $US2.06 million was paid to former president Kerekou in four separate payments. He died in October 2015.
-The eldest son, daughter and second son of the one-time Marxist dictator turned democracy advocate are also alleged to have received $US800,000 between them from ZTE.
-A further $US4 million was paid, in two payments, to the “contract committee”, while the other funds were disbursed to ministers, telecommunications executives and bureaucrats.
-A total of 39 payments to 29 people were recorded in ZTE company files and, according to the source, were made to "get contracts signed and kick out competitors".
-The source said the company won the contracts in Benin, ahead of Finnish giant Nokia.
-The documents show ZTE paid bribes of $US6.8 million to win a $US29 million GSM mobile network contract for the state-owned Libercom. In addition it paid $US6 million in bribes to secure a $US36 million CDMA contract for the telco. This suggests around 22 per cent of the value of each contract was paid out in inducements.
-The person said the money was mostly delivered in cash, via transactions conducted with the Benin branch of French bank Societe Generale.
-One payment for $2 million was routed via a BNP Paribas account in Monaco from an account controlled by ZTE in Hong Kong.
-Some of the bribes were disguised by creating false or inflated invoices issued to a company, MR International, which was ostensibly contracted to build telecommunications infrastructure.
-The revelations could create further problems for ZTE as they appear to breach the tough US Foreign Corrupt Practices Act and could be used by regulators in Washington to further sanction the company.
-They are also likely to cause problems for the company as it seeks to expand in Australia. The federal government said it is considering what, if any, sanctions to place on ZTE after the US ban.
-The WA rail contract is to upgrade the current analogue “radio system” to digital and is due to be awarded in the next few months after the shortlist of five bidders was reduced to two in recent weeks.
-According to a timeline published by the West Australian government, the new system will be operational by late 2020.
-ZTE and Huawei beat Ericsson Australia, Optus and Ansaldo STS, a subsidiary of Japanese firm Hitachi, to be the final two shortlisted candidates.
-The WA rail contract is likely to face scrutiny from the newly established Critical Infrastructure Centre, which sits under the powerful Home Affairs Department, and lists transport among the eight sectors it supervises.
-“The Critical Infrastructure Centre safeguards Australia from the increasingly complex national security risks of sabotage, espionage or coercion,” the centre said on its website.
-The office was established last year, amid growing concerns within the federal government that Chinese companies had taken control of critical infrastructure assets in Australia.
-This realisation followed the sale of the Port of Darwin to a Chinese company and ultimately saw two Chinese bids for NSW electricity network Ausgrid rejected by the federal government.
+Paris: Chinese authorities say they are investigating the former president of Interpol for bribery and other crimes and indicate that political transgressions may have also landed him in trouble.
+In a statement posted on a government website on Monday, the authorities said Meng Hongwei, China's vice-minister for public security, was being investigated due to his own "willfulness and for bringing trouble upon himself".
+Interpol announced on Sunday that Meng had resigned as president of the international police agency, effective immediately, shortly after China made a brief announcement that Meng was under investigation.
+Meng's unexplained disappearance in China late last month, which had prompted the French government and Interpol to make their concerns known publicly, threatened to tarnish Beijing's image.
+Interpol Senior Vice-President Kim Jong Yang of South Korea will become acting president, pending the election of a successor. The statement gave no further details.
+The announcement came shortly after China's top anti-corruption body said that Meng was under investigation, ending days of speculation about his whereabouts but still leaving many questions unanswered.
+His family lost touch with him after he travelled from France to China.
+Meng's wife reported her husband missing, saying he sent her an image of a knife before he disappeared.
+Making her first public comments on the mystery surrounding Meng's whereabouts, Grace Meng on Sunday told reporters in Lyon, France - where Interpol is based - she thinks the knife was her husband's way of trying to tell her he was in danger.
+She said she has had no further contact with him since the message was sent on September 25.
+Four minutes before Meng shared the image, he sent a message saying "wait for my call", she said.
+French prosecutors said on Friday they had launched an investigation.
+On Saturday, Interpol formally requested China to notify the organisation of Meng's whereabouts.
+Meng was elected president of Interpol in 2016 and was due to serve until 2020, according to the organisation's website.
+It was unclear how Meng, the first Chinese national to lead Interpol, could have fallen foul of the Chinese authorities.
+Meng's case draws parallels with other high-profile detentions in China, where President Xi Jinping has launched a massive anti-corruption drive since taking office five years ago.
+The campaign has since punished over 1 million officials of varying stature, who are often suddenly detained without warning only to emerge later to confess their crimes.
+It is highly irregular, however, for the head of an international organisation of the size and distinction of Interpol to disappear.
+Meng's case follows another major disappearance in China of actress Fan Bingbing, who was out of the public eye for months until it was revealed last week that she had been under investigation by tax authorities.
