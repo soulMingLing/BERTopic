@@ -42,8 +42,18 @@ for i in range(1, 311):
         print(year+"错误")
     # print(i)
 
+sentences = []
+for i in range(1, 311):
+    filename = f'{i:03d}.txt'
+    filepath = os.path.join('txts/大洋洲', filename)
+
+    with open(filepath, 'r', encoding='utf-8') as file:
+        for line in file:
+            if line.strip():
+                sentences.append(years[i-1])
+
 # 保存为 TXT 文件
 with open('txts/大洋洲/年份.txt', 'w', encoding='utf-8') as f:
-    f.write('\n'.join(years))
+    f.write('\n'.join(sentences))
 
-print('年份记录数：', len(years))
+print('年份记录数：', len(sentences))
