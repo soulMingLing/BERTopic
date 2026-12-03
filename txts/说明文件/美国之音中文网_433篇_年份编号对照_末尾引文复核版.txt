@@ -1,0 +1,139 @@
+美国之音中文网｜年份与文件编号对照
+编号对应 voachinese_mainland_quote_review_433.zip 内的正文 TXT。编号区间包含首尾。
+按汇编所列刊发日期从早到晚排列，同日沿用原压缩包的顺序。
+
+2012年  001–017  （17篇）
+2013年  018–026  （9篇）
+2014年  027–117  （91篇）
+2015年  118–220  （103篇）
+2016年  221–249  （29篇）
+2017年  250–282  （33篇）
+2018年  283–308  （26篇）
+2019年  309–327  （19篇）
+2020年  328–337  （10篇）
+2021年  338–347  （10篇）
+2022年  348–361  （14篇）
+2023年  362–385  （24篇）
+2024年  386–418  （33篇）
+2025年  419–424  （6篇）
+2026年  425–433  （9篇）
+合计 433 篇
+
+恢复篇目及末尾引文核对记录
+原压缩包共 525 篇。上轮保留 419 篇，本轮恢复 14 篇。
+恢复篇目中，5 篇已从原刊逐字补回末尾引文，9 篇沿用附件正文，可按下列链接查看末尾引文。
+末尾引文包括带引号的原话，以及原刊明确引出的媒体评论、网友留言等直接转录。
+旧编号指 525 篇原压缩包编号，新编号指本次压缩包编号。
+
+旧编号	新编号	刊发日期	标题	核实的末尾引文	处理结果	原刊链接
+019	013	2012-10-05	中国网络观察：航母的娱乐与腐败	杨恒均的读报评论	仅末尾引文缺失，保留附件正文	https://www.voachinese.com/a/china-web-watch-20121005/1521364.html
+028	015	2012-11-28	新官上任一把火，孙政才重庆履新放言反腐	戴晴受访时的评论	仅末尾引文缺失，保留附件正文	https://www.voachinese.com/a/chongqing-cheif-vow-anti-corruption-20121128/1554365.html
+033	016	2012-12-13	中国新领导人加强反腐 严峻挑战仍在	学者任建明的引语	已按原刊补齐	https://www.voachinese.com/a/china-corruption-20121213/1564595.html
+038	017	2012-12-21	人民监督网记者朱瑞峰谈网络反腐	温云超的推文引语	仅末尾引文缺失，保留附件正文	https://www.voachinese.com/a/citizen-watchdog-web-anti-corruption-20121221/1569810.html
+057	019	2013-04-10	山东腐败高官黄胜异地受审，折射中共反腐制度缺陷	报道引出的媒体评论	仅末尾引文缺失，保留附件正文	https://www.voachinese.com/a/china-corruption-huang-sheng-20130410/1638390.html
+059	020	2013-05-07	中国军方鹰派承认腐败是军队战斗力第一杀手	三则网友留言	仅末尾引文缺失，保留附件正文	https://www.voachinese.com/a/military-corruption-20130507/1655989.html
+065	021	2013-07-16	北京看点：葛兰素史克在华行贿 背后是否有政治角力 好学生如何变坏小子	新浪网友留言	仅末尾引文缺失，保留附件正文	https://www.voachinese.com/a/beijing-focus-20130716/1702616.html
+070	022	2013-08-22	美国制药公司被指在华行贿	礼来公司致路透社的邮件回应	已按原刊补齐	https://www.voachinese.com/a/us-drugmaker-china-bribery-20130822/1734868.html
+081	023	2013-09-17	反腐手表专家戴手铐 北京净网抓人行动继续	末段转引的微博留言	仅末尾引文缺失，保留附件正文	https://www.voachinese.com/a/huazong-yangdacai-20130917/1751429.html
+084	024	2013-09-25	网上揭贪官记者刘虎遭北京警方报捕	秦凌在微博上的回应	已按原刊补齐	https://www.voachinese.com/a/anti-corruption-journalist-liuhu-arrest-20130925/1756976.html
+088	025	2013-10-21	贪腐牵累“党国”，习近平王岐山谈经济政治代价	韩德强的微博评论	仅末尾引文缺失，保留附件正文	https://www.voachinese.com/a/xijinping-wangqishan-20131021/1773748.html
+094	027	2014-01-14	习近平: 反腐不怕壮士断腕刮骨疗毒	末条网友留言	已按原刊补齐	https://www.voachinese.com/a/xi-jingping-anti-corruption-20140114/1829796.html
+098	028	2014-01-20	中国看新加坡反腐：严惩还是法治？	末条网友留言	仅末尾引文缺失，保留附件正文	https://www.voachinese.com/a/china-singapore-20140120/1833649.html
+103	030	2014-02-11	中共反腐、东莞扫黄，都需刮骨疗毒？	末条网友留言	已按原刊补齐	https://www.voachinese.com/a/dongguan-raids-prostitution-20140211/1848909.html
+
+仍剔除 92 篇
+其中 82 篇的缺失超过末尾引文范围，10 篇只有节目导语或视频简介。
+
+旧编号	刊发日期	原汇编编号	标题	剔除原因	原刊链接
+013	2012-06-09	013	山东政法委书记在陈光诚事件后落马	原刊“多地撤换政法委书记”小标题下的正文整段缺失。	https://www.voachinese.com/a/shandong-official-removed/1205271.html
+014	2012-06-18	014	薄熙来和“双规”	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/bo-xilai-ccp-20120618/1212311.html
+015	2012-08-13	015	金沙被疑中国行贿 美司法部反腐调查	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/sands-china-us-20120813/1485605.html
+016	2012-09-02	017	“人肉”贪官属中国特色	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/chinas-grasping-officials/1500248.html
+017	2012-09-15	018	官腐败 民怨深 保钓变动乱？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-protest-japan-20120915/1508638.html
+018	2012-09-24	019	王立军获刑15年 薄熙来如何？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-political-scandal-20120924/1514057.html
+020	2012-10-09	022	中国再提薄案，誓言加强反腐	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china_politics_20121009/1522963.html
+021	2012-10-15	023	66万贪官被查，只有2万多受刑事追究，说明什么	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/far-more-corrupt-officials-desciplined-by-party-than-punished-by-law-20121015/1526896.html
+022	2012-11-01	026	曹海波“颠覆罪”获刑八年，纽时揭温家财富报道效应？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/cao-haibo-20121101/1537263.html
+023	2012-11-06	027	中国民众对腐败极为不满 新领导层如何对应	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/chinas-new-leader-face-the-rise-of-the-indicidual-20121106/1540670.html
+024	2012-11-09	029	温家宝反腐？学者挠头	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/wen-jiabao-anti-corruption-20121109/1542864.html
+026	2012-11-24	031	河南新乡工人投诉国企改制腐败 遭打击	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-economy-20121124/1552323.html
+027	2012-11-28	032	专家论在中国如何保护知识产权和反腐败	末尾只有“中国经济市场化和国际融合度亟待提高”小标题，缺少该节正文。	https://www.voachinese.com/a/dc-protecting-ip-and-preventing-corruption-in-china-20121128/1554880.html
+029	2012-12-05	035	中国两地方人大代表涉嫌腐败受罚	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-20121205/1558785.html
+030	2012-12-05	036	四川李春城被查，令计划妻子被抓？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/sichuan-20121205/1558974.html
+031	2012-12-05	037	国际反腐组织评级：中国腐败严重	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corrupt-rating-20121205/1558885.html
+032	2012-12-11	039	长沙一贪腐高官受审 因情妇落马	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/chinese-official-tried-20121211/1562450.html
+034	2012-12-13	041	贼抢煤老总判死缓，苦主高官仅获“双规”	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/thefting-and-corrupted-officials-20121213/1564293.html
+035	2012-12-14	042	贪官、贼、婚外情，中国特色腐败透视镜	末尾介绍中央编译局的背景段落大部分缺失。	https://www.voachinese.com/a/china-corruption-20121214/1564884.html
+036	2012-12-20	043	中国腐败新潮流：12女官员美容反腐落马	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corruption-20121220/1568428.html
+037	2012-12-20	044	监察部官员：贪官不多，百姓和律师：贪官太多	末尾只保留“民间关注当局反腐”小标题，缺少该节正文。	https://www.voachinese.com/a/chinese-corrupted-officials-20121220/1568759.html
+039	2012-12-25	046	蒙冤警官盼司法独立 寄望习近平惩治司法腐败	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/maltreated-police-20121225/1571751.html
+040	2013-01-01	048	南京市长季建业涉嫌违纪接受调查	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corruption-201301017/1771352.html
+041	2013-01-03	049	中国军中禁酒，反了腐败但“伤了感情”？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-military-20130103/1577164.html
+042	2013-01-19	051	中国贪官卷款外逃急抛房产腐败程度令人发指	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/chinese-corrupted-officials-flee-20130119/1587308.html
+043	2013-01-22	052	习近平反腐讲话雷声大 雨点也会大？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/anti-corruption-20130122/1588587.html
+044	2013-01-24	053	中共定五年反腐规划 治本治标？作秀？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-graft-20130124/1589927.html
+045	2013-01-29	054	“公民记者”朱瑞峰称其爆料 惊动北京“大老虎”	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/zhu-ruifeng-20130129/1593135.html
+046	2013-02-01	055	焦点对话：色诱官员落马，赵红霞成“反腐英雄”？	原刊文字部分只有节目导语或嘉宾介绍，未见独立文字正文。	https://www.voachinese.com/a/pro-con-zhao-hongxia-20130201/1595219.html
+047	2013-02-06	057	中国反腐从‘房氏’家族开始	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-20130206/1598411.html
+048	2013-02-14	058	被判受贿罪前中国官员“凯旋”出狱	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/heroic-after-jailed-official-20130214/1603390.html
+049	2013-02-16	059	何清涟：荒谬的慰藉：美国百年前比中国还腐败	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/he-qinglian-201130215/1604679.html
+050	2013-02-22	060	焦点对话：美国“肥咖法案”，触动中国贪官？	原刊文字部分只有节目导语或嘉宾介绍，未见独立文字正文。	https://www.voachinese.com/a/pro-con-fatca-20130222/1608728.html
+051	2013-02-27	062	中国腐败问题积重难返 “裸官”数量至少逾百万	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-naked-official-20130227/1611565.html
+052	2013-03-06	065	打老虎拍苍蝇反被咬 网络反腐势头恐触礁	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/chinese-anti-corruption-journalists-20130306/1616116.html
+053	2013-03-19	069	贪腐致权贵 权贵或致中国革命	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/reform-or-revolution-in-china-20130319/1624539.html
+055	2013-04-03	072	王寒非香港出刊揭腐被湖南郴州法院判刑	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/non-governmental-media-person-20130403/1634078.html
+056	2013-04-04	073	人权观察敦促中国释放北京反腐四公民	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/anti-corruption-20130404/1634517.html
+058	2013-04-18	075	中国军队成为腐败重灾区，总政退休军官抱怨住危房	末尾只保留“豪华军车”小标题，缺少该节正文。	https://www.voachinese.com/a/china-military-force-20130418/1643938.html
+060	2013-05-07	077	重庆市纪委拟双开雷政富 罪名不详	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/chongqing-corruption-case-20130507/1656368.html
+061	2013-05-13	078	中共又一高官落马	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corruption-20130513/1659763.html
+062	2013-05-13	079	情妇媒体人联手反腐 高官刘铁男终于落马	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/high-ranking-chinese-official-investigated-after-expose-20130513/1659794.html
+063	2013-06-04	080	中共展开打击党内贪腐的运动	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corruption-20130604/1674699.html
+064	2013-06-09	081	中国前铁道部长因腐败受审	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-rail-minister-charged-on-corruption/1678152.html
+066	2013-07-19	085	中国反腐人士遭禁，但仍坚持法律维权	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corruption-20130719/1705167.html
+067	2013-08-05	087	揭黑记者赴香港廉政公署举报华润集团高层	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/li-jianjun-20130805/1723586.html
+068	2013-08-08	088	刘铁男被“双开”彰显政府反腐决心？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/former-chinese-senior-official-to-be-prosecuted-for-graft-20130808/1726024.html
+069	2013-08-14	089	中国启动新一轮药企行贿调查	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-launches-new-investigation-of-pharmaceutical-industry-20130814/1729715.html
+071	2013-08-23	092	薄案审理进入第二天，薄否认受贿指控	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/boxilai-case-8-20130823/1735346.html
+072	2013-08-25	093	北京警方证实: 网上揭发官员腐败记者刘虎被刑拘	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/beijing-liu-hu-arrested/1736423.html
+073	2013-08-27	094	中国国营中石油更多官员涉嫌违纪被调查	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/cnpc-investigation-20130827/1737822.html
+074	2013-08-28	095	中共三中全会重经改 反腐能否有作为受质疑	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-sets-november-for-key-communist-party-meeting-20130828/1739079.html
+075	2013-08-30	097	高官贪腐调查及控罪背后的中共权斗	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-polifight-20130830/1740703.html
+076	2013-09-01	098	国资委主任蒋洁敏落马 周永康羽翼几被剪光	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/jiangjiemin-20130901/1741087.html
+077	2013-09-04	099	中国官员双规期间头部闷水致死	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corruption-toture-20130904/1742877.html
+078	2013-09-04	100	习近平反腐打虎欲立威 周永康惨跌还是软着陆？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/xi-jinping-20130904/1742859.html
+079	2013-09-06	101	何清涟：习近平的“反腐尚方剑”是啥铸成？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/on-xi-anti-corruption-imperial-sword-20130906/1744857.html
+080	2013-09-09	103	时事大家谈：大老虎周永康， 中共会打不会打？	原刊文字部分只有节目导语或嘉宾介绍，未见独立文字正文。	https://www.voachinese.com/a/io-zhou-yongkang-20130909/1746082.html
+082	2013-09-23	105	济南街头民众谈薄熙来判刑	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/boxilai-jinan-20130923/1755295.html
+083	2013-09-24	106	反腐败铺张和经济减缓难挡中国人追求奢侈品	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-luxury-20130924/1755971.html
+085	2013-10-14	109	温州一官员死亡案考验中共“双规”制度	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/wenzhou-20131014/1769458.html
+086	2013-10-18	112	焦点对话：官员死亡屡发生，双规是反腐利器还是暗箱恶法？	原刊文字部分只有节目导语或嘉宾介绍，未见独立文字正文。	https://www.voachinese.com/a/pro-con-shuanggui-20131018/1772219.html
+087	2013-10-18	113	透明国际：中国公司最易产生腐败	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-companies-most-at-risk-20131018/1772073.html
+089	2013-11-04	116	中央巡视组下基层 弥补纪检委缺陷？选择性反腐？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/cpc-china-20131104/1782879.html
+090	2013-12-13	121	年终报道：中国反腐有成果但仍缺乏独立监督	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corruption-20131213/1809452.html
+092	2013-12-27	123	中国将有贿赂行为的医药公司列入黑名单	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-health-firms-bribery-20131227/1818614.html
+093	2014-01-05	125	北京看点：贪官的烦恼	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/the-trouble-of-chinese-corrupted-officials-20140105/1823641.html
+095	2014-01-14	127	习近平反腐新举措：军方公务车必须为国产	原刊多段正文仅保留其中一段，报道开头及后续多段均缺失。	https://www.voachinese.com/a/xi-jinping-army-cars-20140114/1829915.html
+096	2014-01-17	128	谷俊山案显示中国官员的贪腐程度超出想象	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-general-corruption-/1832166.html
+097	2014-01-18	129	北京看点：温相通过港媒力表清白 媒体聚焦谁是周后大老虎	末尾只保留“以史为鉴”小标题，缺少该节正文。	https://www.voachinese.com/a/wenjiabao-letter-20140118/1832926.html
+099	2014-01-26	134	许志永因反贪腐身陷囹圄	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/xuzhiyong-20140126/1837824.html
+101	2014-02-04	136	王岐山：腐败要追究相关领导责任	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corruption-20140204/1843984.html
+102	2014-02-06	137	何清涟:政府垄断反腐凸显中国制度落后	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/heqinglian-blog-corruption-china-20140206/1846275.html
+105	2014-02-19	143	海南省副省长冀文林接受腐败调查	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corruption-20140219/1854431.html
+108	2014-03-04	149	中国或借“两会”打“虎”祭旗彰显反腐决心	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-npc-corruption-20140304/1863871.html
+109	2014-03-27	156	三峡集团领导换人 打击国企贪腐会到多高层级？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/three-gorges-corruption-20140327/1880327.html
+110	2014-04-01	158	贪将谷俊山受审 习近平推动反腐	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-general-20140401/1883697.html
+111	2014-04-09	162	周永康旧部郭永祥被“双开”	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corruption-20140409/1889393.html
+113	2014-04-21	165	原安徽军工集团老总涉贪腐被双开	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/huged-defense-firm-20140421/1897739.html
+114	2014-05-13	169	在美中国贪官惶恐吗？	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/corrupted-china-officials-20140513/1913653.html
+115	2014-05-14	170	王岐山对反腐成果不满，不能容忍灯下黑	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/wangqishan-corruption-china-20140514/1914210.html
+116	2014-05-21	174	前摩根大通中国主管涉雇高官子女被查	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/jpmorgan-graft-probe-20140521/1919110.html
+117	2014-05-26	175	中共反腐指向又一高官子女	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-corruption-20140526/1922548.html
+119	2014-06-12	181	贿赂丑闻让中国大学招生公正性备受质疑	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/china-education-corruption-20140612/1935461.html
+121	2014-06-18	183	习近平高调反腐 众亲属抛产相助	对照原刊，缺少最后一段正文。	https://www.voachinese.com/a/xi-jinping-relatives-20140618/1939451.html
+134	2014-07-14	200	时事大家谈：打虎与擢升并举，习式风格意在军中立威？	原刊文字部分只有节目导语或嘉宾介绍，未见独立文字正文。	https://www.voachinese.com/a/issues-and-opinions-20140714-2/1957037.html
+150	2014-08-04	221	时事大家谈：周老虎 - 中共开放迄今最大考验	原刊文字部分只有节目导语或嘉宾介绍，未见独立文字正文。	https://www.voachinese.com/a/issues-and-opinions-20140804-1/1971129.html
+152	2014-08-05	223	时事大家谈：周永康案，习近平向“裙带腐败”宣战？	原刊文字部分只有节目导语或嘉宾介绍，未见独立文字正文。	https://www.voachinese.com/a/issues-and-opinions-20140805-1/1972028.html
+163	2014-08-27	236	时事大家谈：中共反腐斗争的政治和经济代价	原刊文字部分只有节目导语或嘉宾介绍，未见独立文字正文。	https://www.voachinese.com/a/issues-and-opinions-20140827-1/2429785.html
+173	2014-09-22	246	时事大家谈：拍蝇打虎“抓狐狸”—中共秘书为何成“二首长”?	原刊文字部分只有节目导语或嘉宾介绍，未见独立文字正文。	https://www.voachinese.com/a/issues-and-opinions-20140922-2/2458181.html
+410	2019-05-22	589	中共反腐运动致茅台酒公司老板落马	缺少原刊正文中引用《炎黄春秋》的整段引文。	https://www.voachinese.com/a/China-to-Prosecute-Former-Chairman-Of-Maotai-for-Graft-20190522/4927769.html
+524	2026-10-22	729	20届五中全会继续“反腐”  中共官员还有下一波落马潮？	视频页面只提供一段节目简介，未见独立文字正文。	https://www.voachinese.com/a/akio-yaita-20261022/8214032.html
